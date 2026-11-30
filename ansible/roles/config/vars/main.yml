@@ -24,6 +24,14 @@ config_files_backup: true
 # (for example `docker run -e PROVEASIO_NERD_FONTS=0`).
 nerd_fonts: true
 
+# Extra lines added to ~/.zshrc, after Proveasio's own aliases and before
+# Cargo, gvm, SDKMAN and RVM (RVM must make the last PATH change). Set it in
+# ansible/vars/overrides.yml as a block scalar, for example:
+#   zshrc_custom_lines: |
+#     export AWS_PAGER=""
+#     alias k=kubectl
+zshrc_custom_lines: ""
+
 # Neovim config
 neovim_config_url: https://github.com/Ziwi01/astronvim.git
 neovim_config_version: main

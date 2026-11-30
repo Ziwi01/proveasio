@@ -24,6 +24,7 @@ Commonly changed variables:
 | `github_packages` | `latest` for all | Version pins, see [Versions management](./20-versions.md) |
 | `github_api_token` | unset | Token for the GitHub API, see [GitHub API rate limits](./20-versions.md#github-api-rate-limits) |
 | `nerd_fonts` | `true` | Icons in the prompt, tmux, Neovim, lazygit and `ls`, see below |
+| `zshrc_custom_lines` | `""` | Your own lines in `~/.zshrc`, see [Own lines in `.zshrc`](./30-config-files.md#own-lines-in-zshrc) |
 | `neovim_package` | `appimage` | `tarball` where FUSE is missing |
 | `neovim_config_url`, `neovim_config_version` | Ziwi01/astronvim, `main` | Neovim config repository, see [Own config files](./30-config-files.md) |
 | `opencode_config_url`, `opencode_config_version` | Ziwi01/opencode-config, `main` | Shared OpenCode config repository. The version is a branch name, the repository has no releases |

@@ -7,6 +7,18 @@ The [config role](../roles/20-config.md) manages several configuration files. To
 
 Whichever you choose, a file that Proveasio changes is first backed up to `~/.configs_backup`, see [Backups](../roles/20-config.md#backups).
 
+## Own lines in `.zshrc`
+
+For a few exports or aliases you do not need a branch. Put them in `zshrc_custom_lines` in `ansible/vars/overrides.yml`:
+
+```yaml
+zshrc_custom_lines: |
+  export AWS_PAGER=""
+  alias k=kubectl
+```
+
+The lines go into `~/.zshrc` after Proveasio's own aliases, so they can redefine them, and before Cargo, gvm, SDKMAN and RVM. Do not change `PATH` there: RVM warns when `PATH` changes after it, so RVM must stay last. Apply them with a `config` run (`--tags zsh` also works).
+
 :::note[Neovim config]
 The Neovim config (based on AstroNvim) has its own repository. Fork it and change it, or use a different config entirely. For details see [Neovim usage](../../usage/40-vim.md).
 

@@ -348,6 +348,11 @@ if command -v eza &>/dev/null; then
   alias ls='eza'
   alias ll='eza -l'
 fi
+{% if zshrc_custom_lines | default('') | trim %}
+
+# Custom lines (zshrc_custom_lines in ansible/vars/overrides.yml)
+{{ zshrc_custom_lines | trim }}
+{% endif %}
 
 # Cargo
 [[ -s "$HOME/.cargo/env" ]] && . "$HOME/.cargo/env"
