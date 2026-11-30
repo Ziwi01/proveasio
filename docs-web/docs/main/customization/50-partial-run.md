@@ -50,6 +50,7 @@ For particular functionality (`software` + `config`) below tags are available:
 - docker
 - dry
 - dyff
+- eks-kubeconfig-check
 - eks-node-viewer
 - eksctl
 - eza
@@ -117,7 +118,7 @@ ansible-playbook -i inventory.yml setup-ubuntu.yml --tags "aws-tools,terraform-t
 
 | Bundle | Tools |
 |---|---|
-| `aws-tools` | awscli, granted, session-manager-plugin, taws, eksctl, eks-node-viewer, steampipe |
+| `aws-tools` | awscli, granted, session-manager-plugin, taws, eksctl, eks-node-viewer, eks-kubeconfig-check, steampipe |
 | `azure-tools` | azurecli, az-account-switcher |
 | `kubernetes-tools` | kubectl, kubecolor, kubeswitch, k9s, helm, helm-unittest, kubeconform, dyff, kind, stern, crane |
 | `terraform-tools` | tenv, terraform, tofu, terragrunt, tflint, terraform-docs |

@@ -192,6 +192,19 @@ eks-node-viewer --node-selector karpenter.sh/nodepool=default
 eks-node-viewer --extra-labels topology.kubernetes.io/zone
 ```
 
+### Stale EKS kubeconfig entries
+
+A recreated EKS cluster gets a new API endpoint and CA certificate. kubectl keeps the old ones and fails with `dial tcp: lookup <id>.gr7.<region>.eks.amazonaws.com: no such host`, or with `x509: certificate signed by unknown authority` when only the `server:` line was edited. `eks-kubeconfig-check` asks AWS for the endpoint of every EKS cluster in your kubeconfig and compares it with the stored one:
+
+```shell
+$ eks-kubeconfig-check
+ok    prod-eks
+STALE dev-eks: https://3D2A…gr7.us-east-1.eks.amazonaws.com -> https://5F1B…gr7.us-east-1.eks.amazonaws.com
+      fix: aws eks update-kubeconfig --name dev-eks --region us-east-1 --profile dev/AdministratorAccess --alias dev-eks
+```
+
+Run the printed command. It replaces the endpoint and CA of the existing entry, and `--alias` keeps the context name. It also makes that context the current one. The profile comes from `AWS_PROFILE` in the context's token command. `??` means `describe-cluster` failed: the cluster is gone, or your SSO session expired (`aws sso login`). The exit code is 1 when any entry is stale or failed, so you can use it in scripts.
+
 ## AKS clusters (kubelogin)
 
 Uses: [kubelogin](https://github.com/Azure/kubelogin)

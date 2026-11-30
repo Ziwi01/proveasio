@@ -131,7 +131,7 @@ github_packages:
 # Members are include names of tasks/main.yml; every member's include carries
 # the bundle tag. Single members can still be skipped or excluded.
 software_bundles:
-  aws-tools: [awscli, granted, session-manager-plugin, taws, eksctl, eks-node-viewer, steampipe]
+  aws-tools: [awscli, granted, session-manager-plugin, taws, eksctl, eks-node-viewer, eks-kubeconfig-check, steampipe]
   azure-tools: [azurecli, az-account-switcher]
   kubernetes-tools: [kubectl, kubecolor, kubeswitch, k9s, helm, helm-unittest, kubeconform, dyff, kind, stern, crane]
   terraform-tools: [tenv, terraform, tofu, terragrunt, tflint, terraform-docs]

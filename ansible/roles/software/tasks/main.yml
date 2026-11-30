@@ -945,6 +945,22 @@
     - eks-node-viewer
     - aws-tools
 
+# eks-kubeconfig-check - finds kubeconfig entries of recreated EKS clusters
+- name: "[Software] Install eks-kubeconfig-check"
+  ansible.builtin.include_tasks:
+    file: eks-kubeconfig-check.yml
+    apply:
+      tags:
+        - software
+        - eks-kubeconfig-check
+        - aws-tools
+  when: "'eks-kubeconfig-check' not in software_tasks_exclude"
+  tags:
+    - software
+    - versions
+    - eks-kubeconfig-check
+    - aws-tools
+
 # Steampipe - SQL queries against cloud APIs
 - name: "[Software] Install Steampipe"
   ansible.builtin.include_tasks:

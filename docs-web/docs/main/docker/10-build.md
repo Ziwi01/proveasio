@@ -101,7 +101,7 @@ part named in the note, breaks. What installs what is in
 | **IaC** (`terraform-tools`): tenv with Terraform, OpenTofu, Terragrunt; TFLint, terraform-docs | ✅ | ✅ | ❌ |
 | **Spacelift** (`spacelift-tools`): spacectl | ✅ | ✅ | ❌ |
 | **Azure** (`azure-tools`): Azure CLI, kubelogin, az-account-switcher | ✅ | ✅ | ❌ |
-| **AWS** (`aws-tools`): AWS CLI, Granted, Session Manager plugin, taws, eksctl, eks-node-viewer, Steampipe | ✅ | ✅ | ❌ |
+| **AWS** (`aws-tools`): AWS CLI, Granted, Session Manager plugin, taws, eksctl, eks-node-viewer, eks-kubeconfig-check, Steampipe | ✅ | ✅ | ❌ |
 | **opencode** | ✅ | ✅ | ✅ |
 | **opencode-config** (shared OpenCode config) | ✅ | ✅ | ✅ |
 | **ccmux** | ✅ | ⚠️ no notifications [^wsl] | ⚠️ no notifications [^wsl] |

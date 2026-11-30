@@ -401,6 +401,9 @@ check_software_session_manager_plugin() {
 check_software_taws()       { run_cmd taws --version && expect_receipt .github_packages.taws; }
 check_software_eksctl()     { run_cmd eksctl version && expect_receipt .github_packages.eksctl; }
 check_software_eks_node_viewer() { run_cmd eks-node-viewer --version && expect_receipt .github_packages.eks_node_viewer; }
+check_software_eks_kubeconfig_check() {
+  expect_exec "$HOME/.local/bin/eks-kubeconfig-check" && run_cmd zsh -n "$HOME/.local/bin/eks-kubeconfig-check"
+}
 check_software_steampipe()  { run_cmd steampipe --version && expect_receipt .github_packages.steampipe; }
 check_software_uv()         { run_cmd uv --version && expect_receipt .github_packages.uv; }
 check_software_opencode() {

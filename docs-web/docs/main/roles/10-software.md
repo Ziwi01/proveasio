@@ -104,6 +104,7 @@ Python itself is installed by `prepare-ubuntu.sh` with [pyenv](https://github.co
 | `taws` | [taws](https://github.com/huseyinbabal/taws) - terminal UI for AWS resources, in the style of k9s |
 | `eksctl` | [eksctl](https://github.com/eksctl-io/eksctl) - CLI for Amazon EKS clusters, node groups, add-ons and IAM service accounts |
 | `eks-node-viewer` | [eks-node-viewer](https://github.com/awslabs/eks-node-viewer) - live node usage against requests, with cost per node |
+| `eks-kubeconfig-check` | `eks-kubeconfig-check` (part of Proveasio) - finds kubeconfig entries of recreated EKS clusters and prints the `aws eks update-kubeconfig` command that fixes them |
 | `steampipe` | [Steampipe](https://github.com/turbot/steampipe) - SQL queries against cloud APIs. Plugins are not installed: run `steampipe plugin install aws`. |
 
 ### Terraform, OpenTofu and Terragrunt versions
@@ -147,7 +148,7 @@ software_tasks_exclude:
 
 | Bundle | Tools |
 |---|---|
-| `aws-tools` | `awscli`, `granted`, `session-manager-plugin`, `taws`, `eksctl`, `eks-node-viewer`, `steampipe` |
+| `aws-tools` | `awscli`, `granted`, `session-manager-plugin`, `taws`, `eksctl`, `eks-node-viewer`, `eks-kubeconfig-check`, `steampipe` |
 | `azure-tools` | `azurecli`, `az-account-switcher` |
 | `kubernetes-tools` | `kubectl`, `kubecolor`, `kubeswitch`, `k9s`, `helm`, `helm-unittest`, `kubeconform`, `dyff`, `kind`, `stern`, `crane` |
 | `terraform-tools` | `tenv`, `terraform`, `tofu`, `terragrunt`, `tflint`, `terraform-docs` |

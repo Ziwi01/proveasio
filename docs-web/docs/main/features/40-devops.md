@@ -35,6 +35,7 @@
   - [taws](https://github.com/huseyinbabal/taws) - terminal UI for AWS resources, in the style of k9s
   - [eksctl](https://github.com/eksctl-io/eksctl) - CLI for EKS clusters, node groups, add-ons and IAM service accounts
   - [eks-node-viewer](https://github.com/awslabs/eks-node-viewer) - live view of EKS node usage and cost
+  - [eks-kubeconfig-check](../../usage/50-kubernetes.md#stale-eks-kubeconfig-entries) - finds kubeconfig entries of recreated EKS clusters
   - [Steampipe](https://github.com/turbot/steampipe) - query AWS resources with SQL, across accounts and regions
 
 The tools are grouped in bundles (`aws-tools`, `kubernetes-tools`, `terraform-tools`, ...) that can be installed or excluded together, see [Bundles](../roles/10-software.md#bundles).
