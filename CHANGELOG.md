@@ -7,6 +7,8 @@ from the git history by [git-cliff](https://git-cliff.org); do not edit it by ha
 
 ### Features
 
+- **software**: Add eks-kubeconfig-check ([`55d8c01`](https://github.com/Ziwi01/proveasio/commit/55d8c01387842f194379e89445157728cb855da1))
+- **config**: Add zshrc_custom_lines for own .zshrc lines ([`382dac1`](https://github.com/Ziwi01/proveasio/commit/382dac1d3f16967493dc4c2ac7797e73555a19cd))
 - **lazygit**: Pick the AI commit model from a preference list ([`417561b`](https://github.com/Ziwi01/proveasio/commit/417561b604fa461f09b4eb39871f412ea0db648d))
 - **tmux**: Prefix opencode windows with [OC] ([`3c1b26b`](https://github.com/Ziwi01/proveasio/commit/3c1b26b359b03f8658b3937d1d4bc40312d0d92f))
 - **ocs**: Show key hints above the session list ([`45d4710`](https://github.com/Ziwi01/proveasio/commit/45d47106c24d926be564870e6ae8a82401c92fde))
